@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gemelo Digital - Floculador Hidráulico</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9eef3;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    padding: 30px;
+}
+
+h1 {
+    margin: 0;
+}
+
+.container {
+    margin: 50px auto;
+    width: 60%;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #007acc;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005c99;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #003366;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>UNIVERSIDAD NACIONAL DE CAJAMARCA</h1>
+    <h2>Proyecto: Gemelo Digital para Floculador Hidráulico</h2>
+</header>
+
+<div class="container">
+    <h3>Documentos del Proyecto</h3>
+    <p>Accede a los documentos académicos desarrollados en el curso Construcciones Hidráulicas II.</p>
+
+    <a href="Ensayo.pdf" target="_blank">
+        <button>Descargar Ensayo - Gemelo Digital</button>
+    </a>
+
+    <a href="Informe_floculador.pdf" target="_blank">
+        <button>Descargar Informe - Aplicación BIM</button>
+    </a>
+</div>
+
+<footer>
+    HUATAY CUEVA, Abner Edison & SANCHEZ NOVOA, Mauricio - 2026
+</footer>
+
+</body>
+</html>
